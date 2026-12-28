@@ -94,7 +94,7 @@ I enjoy combining technical problem-solving with a business-oriented perspective
 ## 📫 Let's Connect
 
 <p align="center">
-  <a href="www.linkedin.com/in/carolina-brunheta">
+  <a href="https://www.linkedin.com/in/carolina-brunheta">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
